@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+body {
+  	font-family: "Jost", sans-serif;
+  	font-style: normal;
+  	background-color: rgb(242, 231, 196);  	
+    color:(4, 89, 41);
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+.contenedor {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+h1 {
+    color: #2c3e50;
+    font-size: 24px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+}
+
+.error {
+    color: red;
+}
